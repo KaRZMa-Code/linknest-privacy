@@ -40,7 +40,7 @@
 <main id="main" class="policy">
   <div class="shell">
     <h1>LinkNest — Privacy Policy</h1>
-    <p class="meta"><strong>Publisher:</strong> KaRZMa Code<br><strong>Contact:</strong> karzma.code@gmail.com<br><strong>Applies to:</strong> the LinkNest application for Android and Windows<br><strong>Effective date:</strong> <em>August 17, 2026</em><br><strong>Last updated:</strong> <em>August 17, 2026</em></p>
+    <p class="meta"><strong>Publisher:</strong> KaRZMa Code<br><strong>Contact:</strong> karzma.code@gmail.com<br><strong>Applies to:</strong> the LinkNest application for Android and Windows<br><strong>Effective date:</strong> <em>August 17, 2026</em><br><strong>Last updated:</strong> <em>September 1, 2026</em></p>
     <hr>
     <h2>Summary</h2>
     <p>LinkNest is an offline-first app for saving and organizing links. Your links live on your own device, in a database only LinkNest uses.</p>
@@ -100,9 +100,18 @@
     <p><strong>What LinkNest keeps about your Google account.</strong></p>
     <ul>
     <li><strong>On Android</strong>, the email address of the signed-in account is shown in the app so you can tell which account is connected. It is held in memory for the session and is <strong>not written into the app's own storage</strong>. The sign-in session itself is managed by Google Play services on your device, not by LinkNest.</li>
-    <li><strong>On Windows</strong>, sign-in uses a browser-based consent flow, and the resulting credentials are held <strong>in memory only</strong>. They are discarded when the app closes, which is why Windows asks you to authorize again after a restart. Nothing about your Google account is written to disk by LinkNest.</li>
+    <li><strong>On Windows</strong>, sign-in uses a browser-based consent flow. So that you do not have to sign in again every time you open LinkNest, one item is stored on your computer: a <strong>refresh token</strong> — the credential that lets LinkNest reconnect to the Google Drive account you chose.
+      <ul>
+        <li>It is kept in the <strong>Windows Credential Manager</strong>, the store Windows provides for exactly this purpose. Windows encrypts it and makes it readable only by your own Windows user account. It is <strong>not</strong> placed in LinkNest's data folder, is <strong>not</strong> included in a backup you export, and is <strong>not</strong> part of anything synchronised to Google Drive.</li>
+        <li>It is used for one thing only: keeping your Google Drive connection alive so backup and restore work. It is never used for advertising, never used to build an advertising profile, and never used to train artificial-intelligence or machine-learning models.</li>
+        <li><strong>It is never sent to KaRZMa Code, and never uploaded anywhere.</strong> It travels only between your computer and Google, which is where it came from.</li>
+        <li>The short-lived access token, and everything else about the session, stays in memory and is discarded when LinkNest closes.</li>
+        <li>You can see the entry — and delete it yourself — in Windows under <em>Credential Manager → Windows Credentials</em>.</li>
+      </ul>
+    </li>
     </ul>
-    <p><strong>How to disconnect.</strong> Sign out inside LinkNest at any time. You can also revoke the app's access entirely from your Google Account's <a href="https://myaccount.google.com/permissions">third-party access settings</a>. To remove the backup itself, delete the LinkNest backup file from your Google Drive.</p>
+    <p><strong>How to disconnect.</strong> Choose <strong>Disconnect</strong> inside LinkNest at any time. On Windows this <strong>deletes the stored refresh token from the Windows Credential Manager</strong> and asks Google to revoke the app's access, so nothing is left that could reconnect on its own. You can also revoke the app's access entirely from your Google Account's <a href="https://myaccount.google.com/permissions">third-party access settings</a>. To remove the backup itself, delete the LinkNest backup file from your Google Drive.</p>
+    <p><strong>When you will be asked to sign in again.</strong> Only when there is a real reason: you chose Disconnect, you revoked LinkNest's access from your Google account, or Google no longer accepts the stored credential — for example because it expired through long disuse, or your account's security settings changed. LinkNest does not sign you out on a schedule.</p>
     <p><strong>The exact permission requested.</strong> Signing in requests a single OAuth scope and no other: <code class="scope">https://www.googleapis.com/auth/drive.file</code> It grants access only to files LinkNest itself creates in your Drive. LinkNest cannot list, read, modify, or delete anything else in your Google Drive, and does not request a broader permission because it does not need one.</p>
     <p><strong>Limited Use.</strong> LinkNest’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data obtained through this scope is used solely to provide the backup and restore feature described above. It is never transferred to anyone else, never sold, never used for advertising, never used to build advertising profiles, and never used to train artificial-intelligence or machine-learning models. Because LinkNest has no server, that data never reaches KaRZMa Code at all, so no person here can read it.</p>
     <hr>
