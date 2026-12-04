@@ -4,16 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LinkNest — Offline-first link organizer for Android and Windows</title>
-<meta name="description" content="LinkNest is an offline-first app for saving and organizing links into nested categories, with favourites, search, trash, manual backup, and optional Google Drive sync. Your links stay on your device.">
+<meta name="description" content="LinkNest is an offline-first app for saving links and organizing them into folders inside folders, with favourites, search, Trash, backup files and optional Google Drive sync. Your links stay on your device.">
 <link rel="canonical" href="https://linknest.dev/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f15" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LinkNest">
 <meta property="og:title" content="LinkNest — Offline-first link organizer">
-<meta property="og:description" content="Save and organize links into nested categories, on Android and Windows. Works offline; your links stay on your device.">
+<meta property="og:description" content="Save links and organize them into folders, on Android and Windows. Works offline; your links stay on your device.">
 <meta property="og:url" content="https://linknest.dev/">
 <meta property="og:image" content="https://linknest.dev/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The LinkNest logo: a chain link resting in a nest.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/linknest-icon-192.png">
 <link rel="apple-touch-icon" href="img/linknest-icon-192.png">
@@ -32,80 +37,144 @@
       <a href="#features">Features</a>
       <a href="#google-data">Google Drive</a>
       <a href="#privacy">Privacy</a>
-      <a href="privacy/">Privacy Policy</a>
+      <a class="nav-cta" href="privacy/">Privacy Policy</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <div class="shell hero">
-    <img src="img/linknest-icon-512.png" alt="The LinkNest logo: a chain link resting in a nest." width="116" height="116">
-    <h1>LinkNest</h1>
-    <p class="tagline">
-      An offline-first app for saving and organizing your links
-    </p>
-    <p class="lede">
-      LinkNest lets you save links and sort them into categories that can be
-      nested inside one another, so what you keep stays easy to find later. It
-      works fully offline and stores your library on your own device, with
-      optional Google Drive sync if you want a backup you can restore on
-      another device. Available for Android and Windows.
-    </p>
-    <ul class="platforms">
-      <li>Android</li>
-      <li>Windows</li>
-      <li>English &amp; العربية</li>
-    </ul>
+  <div class="hero">
+    <div class="shell">
+      <div class="hero-copy">
+        <img class="hero-logo" src="img/linknest-icon-192.png" alt="The LinkNest logo: a chain link resting in a nest." width="76" height="76">
+        <p class="eyebrow"><strong>Android &amp; Windows</strong> English &amp; <span lang="ar">العربية</span></p>
+        <h1>LinkNest</h1>
+        <p class="tagline">Save your links. <span class="gradient-text">Find them again.</span></p>
+        <p class="lede">
+          LinkNest is an offline-first app for saving links and organizing them
+          into folders — and folders inside folders — so what you keep stays
+          easy to find. It works without an internet connection and keeps your
+          library on your own device, with optional Google Drive sync when you
+          want a backup you can restore on another device.
+        </p>
+        <div class="actions">
+          <a class="button" href="#features">See what it does</a>
+          <a class="button secondary" href="privacy/">Read the Privacy Policy</a>
+        </div>
+        <ul class="trust" aria-label="At a glance">
+          <li>No account</li>
+          <li>No ads</li>
+          <li>No tracking</li>
+          <li>Works offline</li>
+        </ul>
+      </div>
+
+      <div class="device" aria-hidden="true">
+        <div class="device-frame">
+          <div class="device-screen">
+            <div class="app-bar"><b>LinkNest</b><span class="avatar"></span></div>
+            <div class="app-search">Search all links</div>
+            <p class="app-label">Folders</p>
+            <ul class="app-list">
+              <li><span class="tile tile-blue">W</span><span class="text">Work<span>3 folders · 42 links</span></span><span class="count">›</span></li>
+              <li><span class="tile tile-teal">R</span><span class="text">Reading list<span>18 links</span></span><span class="count">›</span></li>
+              <li><span class="tile tile-orange">C</span><span class="text">Recipes<span>2 folders · 27 links</span></span><span class="count">›</span></li>
+              <li><span class="tile tile-purple">T</span><span class="text">Travel<span>9 links</span></span><span class="count">›</span></li>
+            </ul>
+            <p class="app-label">Favourites</p>
+            <ul class="app-list">
+              <li><span class="tile tile-ink">F</span><span class="text">Flutter documentation<span>docs.flutter.dev</span></span><span class="star">★</span></li>
+              <li><span class="tile tile-ink">M</span><span class="text">Material Design 3<span>m3.material.io</span></span><span class="star">★</span></li>
+            </ul>
+            <div class="app-nav"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="floating-card"><span class="dot"></span><div>Works offline<span>Your library stays on this device</span></div></div>
+      </div>
+    </div>
   </div>
 
-  <section id="features">
+  <section id="features" class="alt">
     <div class="shell">
-      <h2>What LinkNest does</h2>
-      <p class="section-lede">
-        A focused link organizer — not a read-later service, and not a
-        general-purpose notes app.
-      </p>
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>Everything in its place</h2>
+        <p class="section-lede">
+          A focused link organizer — not a read-later service, and not a
+          general-purpose notes app.
+        </p>
+      </div>
       <ul class="features">
         <li>
-          <h3>Nested categories</h3>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2.2h7.5A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="M8 14h8"/></svg></span>
+          <h3>Folders inside folders</h3>
           <p>
-            Organize links into categories, and categories inside other
-            categories, as deeply as your collection needs.
+            Organize links into folders, and folders inside other folders, as
+            deep as your collection needs. Give each one an icon and a colour.
           </p>
         </li>
         <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span>
           <h3>Favourites</h3>
-          <p>Mark the links you return to most and reach them in one tap.</p>
+          <p>Star the links you return to most and reach them in one tap.</p>
         </li>
         <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span>
           <h3>Search across everything</h3>
           <p>
-            Search your whole library at once, rather than one category at a
+            Search your whole library at once, rather than one folder at a
             time.
           </p>
         </li>
         <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9.5 7V4.5h5V7"/><path d="M6 7l1 12.5h10L18 7"/><path d="M10 11v5M14 11v5"/></svg></span>
           <h3>Trash and recovery</h3>
           <p>
-            Deleted links go to Trash first, so a mistaken delete can be undone
-            rather than mourned.
+            Deleted folders and links wait in Trash for 30 days, so a mistaken
+            delete can be undone rather than mourned.
           </p>
         </li>
         <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="m8 10 4 4 4-4"/><path d="M4.5 15.5v2A2.5 2.5 0 0 0 7 20h10a2.5 2.5 0 0 0 2.5-2.5v-2"/></svg></span>
           <h3>Backup and restore</h3>
           <p>
             Export your whole library to a file whenever you want, and restore
-            it later or on another device.
+            it later or on another device. Browser bookmarks can be imported
+            too.
           </p>
         </li>
         <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.75 4.75 0 0 0 7 18.5z"/><path d="m9.5 13.5 2 2 3.5-3.5"/></svg></span>
           <h3>Optional Google Drive sync</h3>
           <p>
             Off until you turn it on. When enabled, LinkNest keeps a single
-            backup file of your library in your own Google Drive, so you can
-            restore it or move to another device. See
-            <a href="#google-data">how LinkNest uses Google Drive</a> below.
+            backup file of your library in your own Google Drive. See
+            <a href="#google-data">how LinkNest uses Google Drive</a>.
+          </p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg></span>
+          <h3>Share a folder</h3>
+          <p>
+            Send a folder, with everything inside it, as one file. Whoever
+            receives it adds it to their own LinkNest as a new folder.
+          </p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/><path d="M12 14.5v2"/></svg></span>
+          <h3>App Lock</h3>
+          <p>
+            Ask for your fingerprint, face or device PIN before your links are
+            shown. The check is your device's; LinkNest never sees any of it.
+          </p>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="13" height="9.5" rx="1.5"/><path d="M6 18h6"/><rect x="16.5" y="8" width="5" height="11" rx="1.3"/></svg></span>
+          <h3>At home on both platforms</h3>
+          <p>
+            A phone layout on Android; keyboard shortcuts and drag and drop on
+            Windows. Light and dark themes, in English and Arabic.
           </p>
         </li>
       </ul>
@@ -114,100 +183,122 @@
 
   <section id="google-data">
     <div class="shell">
-      <h2>How LinkNest uses Google Drive</h2>
-      <p class="section-lede">
-        LinkNest works fully without a Google Account. Google Drive is used for
-        one optional feature — backing up your link library so you can restore
-        it or move it to another device — and LinkNest asks for access only at
-        the moment you turn that feature on.
-      </p>
+      <div class="section-head">
+        <p class="kicker">Google Drive</p>
+        <h2>How LinkNest uses Google Drive</h2>
+        <p class="section-lede">
+          LinkNest works fully without a Google Account. Google Drive is used for
+          one optional feature — backing up your link library so you can restore
+          it or move it to another device — and LinkNest asks for access only at
+          the moment you turn that feature on.
+        </p>
+      </div>
       <dl class="disclosure">
-        <dt>Why LinkNest requests access</dt>
-        <dd>
-          To save and retrieve one backup file containing your LinkNest
-          library — your links, your categories, and your app preferences — in
-          your own Google Drive. That backup is what lets you recover your
-          library after reinstalling, or continue on a second device.
-        </dd>
-
-        <dt>When access is requested</dt>
-        <dd>
-          Only when you open Settings and enable Google Drive sync, and then
-          sign in with the Google Account you choose. Sync is off by default,
-          and every other feature works without signing in. You can sign out at
-          any time.
-        </dd>
-
-        <dt>What LinkNest asks for</dt>
-        <dd>
-          A single permission:
-          <code class="scope">https://www.googleapis.com/auth/drive.file</code>
-          This is the narrowest Drive permission Google offers. It grants access
-          <strong>only to files LinkNest itself creates</strong> — which is all
-          LinkNest needs, since it only ever reads and writes its own backup
-          file. A broader permission would let LinkNest see files that have
-          nothing to do with it, so it does not request one.
-        </dd>
-
-        <dt>What LinkNest does with it</dt>
-        <dd>
-          It uploads its backup file when a sync runs — either when you tap
-          <em>Sync now</em>, or automatically at app start if you have switched
-          automatic sync on — and downloads that same file when you restore or
-          set up another device. Nothing else in your Drive is read, written,
-          or deleted.
-        </dd>
-
-        <dt>What LinkNest cannot see</dt>
-        <dd>
-          Any other file in your Google Drive. Documents, photos, and files
-          created by other apps are outside the requested permission, and
-          LinkNest never asks for, receives, or stores them.
-        </dd>
-
-        <dt>Where the data goes</dt>
-        <dd>
-          Into your own Google Drive account, directly from your device.
-          LinkNest has no server, so your library and your Google data are
-          never sent to KaRZMa Code, never shared with anyone else, never sold,
-          and never used for advertising or analytics.
-        </dd>
-
-        <dt>Limited Use</dt>
-        <dd>
-          LinkNest's use of information received from Google APIs adheres to the
-          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google
-          API Services User Data Policy</a>, including the Limited Use
-          requirements.
-        </dd>
+        <div>
+          <dt>Why LinkNest requests access</dt>
+          <dd>
+            To save and retrieve one backup file containing your LinkNest
+            library — your links, your folders, and your app preferences — in
+            your own Google Drive. That backup is what lets you recover your
+            library after reinstalling, or continue on a second device.
+          </dd>
+        </div>
+        <div>
+          <dt>When access is requested</dt>
+          <dd>
+            Only when you open Settings and enable Google Drive sync, and then
+            sign in with the Google Account you choose. Sync is off by default,
+            and every other feature works without signing in. You can
+            disconnect at any time.
+          </dd>
+        </div>
+        <div class="wide">
+          <dt>What LinkNest asks for</dt>
+          <dd>
+            A single permission:
+            <code class="scope">https://www.googleapis.com/auth/drive.file</code>
+            This is the narrowest Drive permission Google offers. It grants access
+            <strong>only to files LinkNest itself creates</strong> — which is all
+            LinkNest needs, since it only ever reads and writes its own backup
+            file. A broader permission would let LinkNest see files that have
+            nothing to do with it, so it does not request one.
+          </dd>
+        </div>
+        <div>
+          <dt>What LinkNest does with it</dt>
+          <dd>
+            It uploads its backup file when a sync runs — when you tap
+            <em>Sync now</em>, or, while <em>Sync automatically</em> is on, when
+            the app starts and a few seconds after you add a link or a folder —
+            and downloads that same file when Drive holds a newer copy, such as
+            one made on your other device. Nothing else in your Drive is read,
+            written, or deleted.
+          </dd>
+        </div>
+        <div>
+          <dt>What LinkNest cannot see</dt>
+          <dd>
+            Any other file in your Google Drive. Documents, photos, and files
+            created by other apps are outside the requested permission, and
+            LinkNest never asks for, receives, or stores them.
+          </dd>
+        </div>
+        <div>
+          <dt>Where the data goes</dt>
+          <dd>
+            Into your own Google Drive account, directly from your device.
+            LinkNest has no server, so your library and your Google data are
+            never sent to KaRZMa Code, never shared with anyone else, never sold,
+            and never used for advertising or analytics.
+          </dd>
+        </div>
+        <div>
+          <dt>Limited Use</dt>
+          <dd>
+            LinkNest's use of information received from Google APIs adheres to the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google
+            API Services User Data Policy</a>, including the Limited Use
+            requirements.
+          </dd>
+        </div>
       </dl>
-      <a class="button" href="privacy/">Read the Privacy Policy</a>
     </div>
   </section>
 
-  <section id="privacy">
-    <div class="shell">
-      <h2>Local first, and private by default</h2>
-      <p class="section-lede">
-        LinkNest has no server of its own. There is no account to create and
-        nothing to sign up for.
-      </p>
-      <ul class="privacy-points">
-        <li>Your links are stored on your device, not uploaded to us.</li>
-        <li>
-          No analytics, no crash reporting, no advertising, and no tracking
-          identifiers.
-        </li>
-        <li>
-          Google Drive sync is optional, off by default, and limited to the
-          single backup file the app creates.
-        </li>
-        <li>
-          The full detail — including the few occasions LinkNest uses the
-          internet — is in the privacy policy.
-        </li>
+  <section id="privacy" class="alt">
+    <div class="shell split">
+      <div class="section-head">
+        <p class="kicker">Privacy</p>
+        <h2>Local first, and private by default</h2>
+        <p class="section-lede">
+          LinkNest has no server of its own. There is no account to create and
+          nothing to sign up for.
+        </p>
+        <div class="actions">
+          <a class="button" href="privacy/">Read the Privacy Policy</a>
+        </div>
+      </div>
+      <ul class="check-list">
+        <li><div><strong>Your links stay on your device</strong><span>They are kept in the app's own storage, not uploaded to us.</span></div></li>
+        <li><div><strong>No analytics, no ads, no tracking</strong><span>No crash reporting and no tracking identifiers either.</span></div></li>
+        <li><div><strong>Google Drive sync is optional</strong><span>Off by default, and limited to the single backup file the app creates.</span></div></li>
+        <li><div><strong>The internet only when needed</strong><span>To read a saved page's title and icon, and for Google Drive sync if you turn it on. The privacy policy has the full detail.</span></div></li>
       </ul>
-      <a class="button" href="privacy/">Read the Privacy Policy</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="shell">
+      <div class="cta-card">
+        <div>
+          <h2>Your data, explained plainly</h2>
+          <p>The full privacy policy, in English and in Arabic.</p>
+        </div>
+        <div class="actions">
+          <a class="button" href="privacy/">Privacy Policy</a>
+          <a class="button" href="privacy/ar/" lang="ar">سياسة الخصوصية</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -215,13 +306,28 @@
 
 <footer class="site-footer">
   <div class="shell">
-    <p>LinkNest is developed and published by <strong>KaRZMa&nbsp;Code</strong>.</p>
-    <p><a href="mailto:karzma.code@gmail.com">karzma.code@gmail.com</a></p>
-    <p>
-      <a href="privacy/">Privacy Policy</a> ·
-      <a href="privacy/ar/" lang="ar">سياسة الخصوصية</a>
-    </p>
-    <p>&copy; <span data-current-year>2026</span> KaRZMa Code</p>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><img src="img/linknest-icon-192.png" alt="" width="28" height="28"> LinkNest</p>
+        <p>An offline-first link organizer for Android and Windows.</p>
+        <p>LinkNest is developed and published by <strong>KaRZMa&nbsp;Code</strong>.</p>
+      </div>
+      <div>
+        <h2>Privacy</h2>
+        <ul>
+          <li><a href="privacy/">Privacy Policy</a></li>
+          <li><a href="privacy/ar/" lang="ar">سياسة الخصوصية</a></li>
+          <li><a href="#google-data">How LinkNest uses Google Drive</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:karzma.code@gmail.com">karzma.code@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; <span data-current-year>2026</span> KaRZMa Code</p>
   </div>
 </footer>
 
